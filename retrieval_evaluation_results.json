@@ -1,0 +1,361 @@
+{
+  "summary": {
+    "number_of_queries": 4,
+    "mean_mrr": 1.0,
+    "hit_at_5": 1.0,
+    "hit_at_10": 1.0,
+    "precision_at_5": 1.0,
+    "precision_at_10": 1.0,
+    "mean_latency_ms": 5361.329899998964
+  },
+  "test_cases": [
+    {
+      "test_id": "Q1",
+      "query": "large language models",
+      "expected_category": "Computer Science",
+      "expected_paper_id": "2401.00003",
+      "expected_title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+      "success": true,
+      "retrieved_count": 30,
+      "latency_ms": 7889.691899996251,
+      "mrr": 1.0,
+      "hit_at_5": 1,
+      "hit_at_10": 1,
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.58862996
+        },
+        {
+          "rank": 2,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.5857818
+        },
+        {
+          "rank": 3,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.58520794
+        },
+        {
+          "rank": 4,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.5764675
+        },
+        {
+          "rank": 5,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.57539064
+        },
+        {
+          "rank": 6,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.57451785
+        },
+        {
+          "rank": 7,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.57074326
+        },
+        {
+          "rank": 8,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.57008016
+        },
+        {
+          "rank": 9,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.56899714
+        },
+        {
+          "rank": 10,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.5681561
+        }
+      ]
+    },
+    {
+      "test_id": "Q2",
+      "query": "metamaterials inverse design interpretable learning",
+      "expected_category": "Computer Science",
+      "expected_paper_id": "2401.00003",
+      "expected_title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+      "success": true,
+      "retrieved_count": 31,
+      "latency_ms": 5466.460999974515,
+      "mrr": 1.0,
+      "hit_at_5": 1,
+      "hit_at_10": 1,
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "physics.optics, cs.LG",
+          "score": 1.0
+        },
+        {
+          "rank": 2,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.8886012
+        },
+        {
+          "rank": 3,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.8826291
+        },
+        {
+          "rank": 4,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.8822378
+        },
+        {
+          "rank": 5,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.87617487
+        },
+        {
+          "rank": 6,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.871963
+        },
+        {
+          "rank": 7,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.8686948
+        },
+        {
+          "rank": 8,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.8684523
+        },
+        {
+          "rank": 9,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.8673867
+        },
+        {
+          "rank": 10,
+          "id": "2401.00003",
+          "title": "Generative Inverse Design of Metamaterials with Functional Responses by Interpretable Learning",
+          "category": "Computer Science",
+          "score": 0.8655756
+        }
+      ]
+    },
+    {
+      "test_id": "Q3",
+      "query": "sector rotation factor model financial markets",
+      "expected_category": "Quantitative Finance",
+      "expected_paper_id": "2401.00001",
+      "expected_title": "Sector Rotation by Factor Model and Fundamental Analysis",
+      "success": true,
+      "retrieved_count": 31,
+      "latency_ms": 4066.358999989461,
+      "mrr": 1.0,
+      "hit_at_5": 1,
+      "hit_at_10": 1,
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "q-fin.PM",
+          "score": 1.0
+        },
+        {
+          "rank": 2,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.8352816
+        },
+        {
+          "rank": 3,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.82940835
+        },
+        {
+          "rank": 4,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.812958
+        },
+        {
+          "rank": 5,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.8126778
+        },
+        {
+          "rank": 6,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.8126706
+        },
+        {
+          "rank": 7,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.8111687
+        },
+        {
+          "rank": 8,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.8105356
+        },
+        {
+          "rank": 9,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.8102344
+        },
+        {
+          "rank": 10,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.8098192
+        }
+      ]
+    },
+    {
+      "test_id": "Q4",
+      "query": "financial market sector rotation",
+      "expected_category": "Quantitative Finance",
+      "expected_paper_id": "2401.00001",
+      "expected_title": "Sector Rotation by Factor Model and Fundamental Analysis",
+      "success": true,
+      "retrieved_count": 31,
+      "latency_ms": 4022.807700035628,
+      "mrr": 1.0,
+      "hit_at_5": 1,
+      "hit_at_10": 1,
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "top_results": [
+        {
+          "rank": 1,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "q-fin.PM",
+          "score": 1.0
+        },
+        {
+          "rank": 2,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.7670425
+        },
+        {
+          "rank": 3,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.76522225
+        },
+        {
+          "rank": 4,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.763815
+        },
+        {
+          "rank": 5,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.7626533
+        },
+        {
+          "rank": 6,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.76116943
+        },
+        {
+          "rank": 7,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.7609718
+        },
+        {
+          "rank": 8,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.7608634
+        },
+        {
+          "rank": 9,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.7607715
+        },
+        {
+          "rank": 10,
+          "id": "2401.00001",
+          "title": "Sector Rotation by Factor Model and Fundamental Analysis",
+          "category": "Quantitative Finance",
+          "score": 0.7593324
+        }
+      ]
+    }
+  ]
+}

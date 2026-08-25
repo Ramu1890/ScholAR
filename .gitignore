@@ -1,0 +1,5 @@
+__pycache__/
+aws.txt
+test_dir/
+*.ipynb
+venv/
